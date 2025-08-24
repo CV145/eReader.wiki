@@ -1,0 +1,3 @@
+**August 23, 2025**
+
+ I love reading. I have 2 kindles and a Boox Palma 2 and a Remarkable tablet and frequent my library all the time to read something new. So... why not dive deep into a single project, learning everything there is to know about fullstack web development by combining it with something I love? To future employers I hope this documentation can help in showcasing my thought process behind how I code and how I planned and coded this project out. I plan to stick to a single project instead of doing several smaller ones, as that can end up being more organized and allows me to really dig deep and learn this stuff.
