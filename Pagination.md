@@ -1,0 +1,1 @@
+This page describes how I dealt with the issue of pagination: dividing the ebook into pages.
